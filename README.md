@@ -38,5 +38,7 @@ Embed videos as base64 the same way as the images so the single file stays self-
 
 ## Outstanding placeholders
 
-Email, Facebook, Instagram, areas covered, owner name and photo, real reviews, accreditation
-logos, hero video and before/after transformation videos.
+Email, Facebook, Instagram, owner name and photo, real reviews, accreditation logos, hero video
+and before/after transformation videos.
+
+Areas covered are live: Swansea and 17 surrounding areas, listed in the `#areas` section.
