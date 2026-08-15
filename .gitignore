@@ -1,0 +1,5 @@
+# raw source media stays local (large PNGs / leaflet).
+# the compressed webp derivatives that the build actually uses live in _src/assets
+/*.png
+/*.jpeg
+/*.jpg
