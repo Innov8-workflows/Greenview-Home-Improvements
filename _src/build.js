@@ -12,8 +12,9 @@ const mime = f => ({'.webp':'image/webp','.png':'image/png','.jpg':'image/jpeg',
 const uri  = f => 'data:' + mime(f) + ';base64,' + fs.readFileSync(path.join(ASSETS, f)).toString('base64');
 
 const MAP = {
-  FAVICON: 'favicon.png',
-  LOGO:    'logo.webp',
+  FAVICON:   'favicon.png',
+  LOGO:      'logo.webp',        // light background version, used in the navbar and footer
+  LOGO_DARK: 'logo-dark.webp',   // transparent white and lime version, used on the hero photo
   HERO_A:  'lg-resin-1.webp',
   HERO_B:  'lg-roof-1.webp',
   HERO_C:  'lg-patio-paving-1.webp',
