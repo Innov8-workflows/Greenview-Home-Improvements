@@ -22,6 +22,7 @@ const MAP = {
   TR_2:    'lg-UPVC-install-1.webp',
   TR_3:    'lg-fencing-1.webp',
   CTA_BG:  'lg-artifical-grass-1.webp',
+  ABOUT:   'about-van.webp',
   G1:      'sm-resin-1.webp',
   G2:      'sm-roof-1.webp',
   G3:      'sm-patio-paving-1.webp',
